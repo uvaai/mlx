@@ -122,7 +122,7 @@ We will organize an extra exam session during which you can ask the course staff
 
 Final exam consisting of open questions about the machine learning theory.
 
-* Tuesday, June 15th, 14:00-17:00
+* Tuesday, December 15th, 14:00-17:00
 
 <!-- TODO location -->
 
