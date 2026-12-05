@@ -62,6 +62,10 @@ Recap Machine Learning 1:
         "Programming notebook: Polynomial Regression [submit]": /ml1/module4/polynomial-regression
         "Written assignment: Algorithmic Bias [submit]": /ml1/module4/algorithmic-bias
 
+    Exam:
+        Exam material: /ml1/exam/material
+        Practice exam: /ml1/exam/practice
+
 Module 1 [15/09/26]:
     Overview: /ml2/module1/overview
     Theory Videos:
